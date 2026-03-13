@@ -1,0 +1,60 @@
+{
+  "username": "Information",
+  "avatar_url": "https://media.discordapp.net/attachments/1403411346325897226/1403411463837712537/Union_Flag.png?ex=68b323c7&is=68b1d247&hm=3693eb156990f44b7b9b89a9e78488990ec89e45a551d23416396ebe9d064dd3&=&format=webp&quality=lossless&width=800&height=800",
+  "content": null,
+  "embeds": [
+    {
+      "description": "# <:CoatofArms:1410441846697758751> SVENSKA-NORSKA UNIONEN\n\n> The aftermath of the Napoleonic Wars saw Denmark cede Norway to Sweden. Following a short war, the Convention of Moss saw Sweden and Norway enter a personal union under the Swedish Monarchy, although Norway kept a level of self-autonomy.",
+      "color": 13865528,
+      "image": {
+        "url": "https://media.discordapp.net/attachments/1403411346325897226/1410709099842371594/FirstColor.png?ex=68b3523b&is=68b200bb&hm=8cd2fcc2029c34ff3c12ae654417e50c5de22b298c9f6c3370904206e7b77ee4&=&format=webp&quality=lossless&width=1600&height=213"
+      },
+      "thumbnail": {
+        "url": "https://media.discordapp.net/attachments/1403411346325897226/1410710200947839026/TripleCrown.png?ex=68b35341&is=68b201c1&hm=3ecf6de560c0a1409f7c0eceed9e70753f043000b9f4b0d81e4600c51b6a8cd0&=&format=webp&quality=lossless&width=809&height=453"
+      },
+      "fields": [
+        {
+          "name": "<:RoyalCrown:1410697765943771279> Looking to Enlist?",
+          "value": "> Explore potential pathways through our comprehensive structure of the Army.\n> <#1023728417952251914>"
+        },
+        {
+          "name": "<:One:1432022820413509652>  Foreign Representative?",
+          "value": "> Representing another nation? Ask us questions below or apply for entry into the server.\n> <#1411102151085654026>",
+          "inline": true
+        },
+        {
+          "name": "<:Two:1432022823093670050> General Questions?",
+          "value": "> Wanting to know more before enlisting, or require assistance? Ask below!\n> <#1023726414182223913>",
+          "inline": true
+        }
+      ]
+    },
+    {
+      "title": "Important Links",
+      "color": 9858873,
+      "fields": [
+        {
+          "name": "Main Group",
+          "value": "[Roblox Group](https://www.roblox.com/communities/872222798/Svensk-Norska-Uni-nen#!/about)",
+          "inline": true
+        },
+        {
+          "name": "Medal Database",
+          "value": "[Trello](https://trello.com/b/si1FR1l3/svenska-armens-dekorationsdatabas)",
+          "inline": false
+        },
+        {
+          "name": "Server Invite",
+          "value": "https://discord.gg/svensknorska",
+          "inline": false
+        },
+        {
+          "name": "Ad Mortem Server",
+          "value": "https://discord.gg/mtZmXnpskB",
+          "inline": true
+        }
+      ]
+    }
+  ],
+  "attachments": []
+}
